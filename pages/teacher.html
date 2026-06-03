@@ -1,0 +1,36 @@
+<h1>Teacher Dashboard</h1>
+    <p>หน้าสำหรับอาจารย์หรือผู้พัฒนาหลักสูตร ใช้ดูแนวโน้มตลาดแรงงาน ทักษะที่ผู้เรียนขาด และคำแนะนำในการปรับหลักสูตร</p><br>
+    <div class="grid">
+      <div class="card"><h2>ผู้ใช้งานทั้งหมด</h2><div class="admin-stat">230</div><p>นักศึกษา 150 คน / คนทำงาน 80 คน</p></div>
+      <div class="card"><h2>AI Readiness เฉลี่ย</h2><div class="admin-stat">72%</div><p>คะแนนเฉลี่ยจากแบบประเมินทักษะ</p></div>
+      <div class="card"><h2>รายได้จำลองเดือนนี้</h2><div class="admin-stat" id="teacherRevenue">0 บาท</div><p>จากคอร์ส ติวเตอร์ และประกาศงาน</p></div>
+    </div>
+    <div class="grid-2">
+      <div class="white-card">
+        <h2>Top Skills in Demand</h2>
+        <p class="muted" style="margin-bottom:15px;">อ้างอิงจาก World Economic Forum Future of Jobs Report 2025, LinkedIn Skills on the Rise และงานวิจัยด้าน AI Workforce Development</p>
+        <table>
+          <thead><tr><th>ทักษะ</th><th>Importance</th><th>Source</th></tr></thead>
+          <tbody>
+            <tr><td>AI Literacy</td><td><span class="badge">Very High</span></td><td>WEF 2025</td></tr>
+            <tr><td>Analytical Thinking</td><td><span class="badge">Very High</span></td><td>WEF 2025</td></tr>
+            <tr><td>Technological Literacy</td><td><span class="badge">High</span></td><td>WEF 2025</td></tr>
+            <tr><td>Prompt Engineering</td><td><span class="badge">High</span></td><td>LinkedIn / AI Skills Trend</td></tr>
+            <tr><td>Data Analytics</td><td><span class="badge">High</span></td><td>LinkedIn / Labor Market</td></tr>
+            <tr><td>Communication</td><td><span class="badge">High</span></td><td>AI Workforce Research</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="white-card"><h2>Skill Gap Analytics</h2><canvas id="teacherSkillChart"></canvas></div>
+    </div>
+    <div class="grid">
+      <div class="card"><h2>Curriculum Recommendation</h2><p>• เพิ่ม Module: Prompt Engineering</p><p>• เพิ่ม Module: AI Literacy</p><p>• เพิ่ม Module: Data Analytics</p><p>• เพิ่ม Module: AI Ethics</p><p>• เพิ่ม Project-based Learning ร่วมกับบริษัท</p></div>
+      <div class="card"><h2>Business Insight</h2><p>คอร์สขายดีที่สุด: Prompt Engineering for Work</p><p>ติวเตอร์ยอดนิยม: อาจารย์กิตติ</p><p>บริษัทที่ลงประกาศมากที่สุด: SCB TechX</p></div>
+    </div>
+    <div class="card">
+      <h2>Research References</h2>
+      <p>• World Economic Forum. Future of Jobs Report 2025</p>
+      <p>• LinkedIn. Skills on the Rise / AI Skills Trend</p>
+      <p>• AI Workforce Development Research</p>
+      <p style="color:#666;margin-top:12px;">ข้อมูลในระบบใช้เป็นกรอบอ้างอิงเพื่อกำหนดชุดทักษะเป้าหมาย และนำไปวิเคราะห์ Skill Gap ระหว่างผู้เรียนกับความต้องการของตลาดแรงงานยุค AI</p>
+    </div>

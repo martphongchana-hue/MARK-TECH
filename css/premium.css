@@ -1,0 +1,35 @@
+.pricing-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
+.pricing-card{
+  background:#fff;
+  border-radius:20px;
+  padding:25px;
+  box-shadow:0 5px 15px rgba(0,0,0,.1);
+  text-align:center;
+}
+.pricing-card h2{ color:#271f66; }
+.pricing-card h3{ color:#00c4b3; margin:15px 0; }
+.pricing-card ul{ list-style:none; text-align:left; padding:0; }
+.pricing-card li{ margin:10px 0; }
+.pricing-card button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:12px;
+  background:#271f66;
+  color:white;
+  cursor:pointer;
+}
+.premium{ border:3px solid #00c4b3; }
+.pro{ border:3px solid gold; }
+#premium .pricing-card{
+  display:flex;
+  flex-direction:column;
+  min-height:330px;
+}
+#premium .pricing-card ul{ flex:1; }
+#premium .pricing-card button{ margin-top:auto; }

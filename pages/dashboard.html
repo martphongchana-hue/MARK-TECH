@@ -1,0 +1,31 @@
+<h1>Dashboard</h1>
+  <p>ผลวิเคราะห์ทักษะผู้ใช้ เทียบกับความต้องการตลาดแรงงาน</p><br>
+
+  <div class="white-card">
+    <h2>ข้อมูลผู้ใช้</h2>
+    <p id="userInfo"></p>
+  </div>
+
+  <br>
+
+  <div class="grid-2">
+      <div class="white-card">
+        <h2>Radar Chart</h2>
+        <canvas id="radarChart"></canvas>
+        <div style="margin-top:15px;padding:14px;background:#f8fafc;border-radius:8px;">
+          <p><b>Skill Gap Analysis:</b> กราฟเปรียบเทียบทักษะผู้ใช้กับชุดทักษะเป้าหมายที่อ้างอิงจาก WEF Future of Jobs Report 2025, LinkedIn Skills on the Rise และงานวิจัยด้าน AI Workforce Development</p>
+        </div>
+      </div>
+      <div class="white-card">
+        <h2>Skill Score</h2>
+        <div class="score" id="dashScore">45%</div>
+        <div id="skillBars"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Skill Gap + Course Banner</h2>
+      <div id="gapList"></div>
+      <button class="btn" data-go="marketplace">ดูคอร์สที่แนะนำ</button>
+      <button class="btn secondary" data-go="tutors">ดูติวเตอร์</button>
+      <button class="btn secondary" id="exportBtn">Export รายงาน</button>
+    </div>
